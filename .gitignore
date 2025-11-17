@@ -1,0 +1,12 @@
+# .gitignore
+*.pyc
+__pycache__/
+*.pth
+*.pkl
+*.joblib
+venv/
+.env
+.vscode/
+.idea/
+*.log
+.DS_Store
